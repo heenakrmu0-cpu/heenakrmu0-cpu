@@ -11,7 +11,11 @@
 
 🌷 About Me
 
-<img align="right" width="190" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>Hey! I'm Heena, a Computer Science student passionate about technology and innovation.
+<p align="center">
+<img src="./assets/heena-ai-animation.gif"width="100%" alt ="3D Ai Technology Animation" />
+</p> 
+
+Hey! I'm Heena, a Computer Science student passionate about technology and innovation.
 
 🎓 University: K.R. Mangalam University, Gurugram
 
