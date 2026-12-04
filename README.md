@@ -12,7 +12,7 @@
 🌷 About Me
 
 <p align="center">
-<img src="./assets/heena-ai-animation.gif"width="100%" alt ="3D Ai Technology Animation" />
+<img src="./assets/download.gif"width="100%" alt ="3D Ai Technology Animation" />
 </p> 
 
 Hey! I'm Heena, a Computer Science student passionate about technology and innovation.
